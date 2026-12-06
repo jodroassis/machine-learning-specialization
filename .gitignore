@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados grandes e modelos
+*.h5
+*.keras
+*.pkl
+dados/raw/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
