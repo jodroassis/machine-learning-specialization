@@ -1,8 +1,12 @@
+# Bibliotecas usadas no curso
 numpy
 pandas
 matplotlib
 scikit-learn
 tensorflow
 xgboost
-jupyterlab
+
+# Jupyter (VS Code usa o ipykernel para rodar os notebooks)
+ipykernel
 ipywidgets
+jupyterlab

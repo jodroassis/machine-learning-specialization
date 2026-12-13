@@ -64,16 +64,51 @@ Projetos próprios, feitos fora do curso, para praticar com dados reais. Detalhe
 └── requirements.txt
 ```
 
-## ⚙️ Como rodar os notebooks
+## ⚙️ Como rodar os notebooks (VS Code)
+
+**Pré-requisitos:** [Python 3.12](https://www.python.org/downloads/) (versão estável compatível com TensorFlow e as demais bibliotecas; qualquer 3.10+ serve), [Git](https://git-scm.com/downloads) e [VS Code](https://code.visualstudio.com/). No Windows, marque **"Add python.exe to PATH"** no instalador do Python.
+
+**1. Clonar e criar o ambiente virtual**
 
 ```bash
-git clone https://github.com/<seu-usuario>/machine-learning-specialization.git
+git clone https://github.com/jodroassis/machine-learning-specialization.git
 cd machine-learning-specialization
-python -m venv .venv
-source .venv/bin/activate      # no Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-jupyter lab
+python -m venv .venv          # no macOS/Linux pode ser python3
 ```
+
+**2. Ativar o ambiente e instalar as dependências**
+
+```bash
+# Windows (PowerShell)
+.venv\Scripts\Activate.ps1
+# macOS / Linux
+source .venv/bin/activate
+
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+> No Windows, se o PowerShell bloquear o script de ativação, rode uma vez:
+> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
+
+**3. Abrir no VS Code**
+
+```bash
+code .
+```
+
+- Aceite instalar as **extensões recomendadas** (Python, Pylance e Jupyter), listadas em `.vscode/extensions.json`.
+- Abra um `.ipynb`, clique em **Select Kernel** (canto superior direito) → **Python Environments** → `.venv`.
+- Rode uma célula com `Shift+Enter`.
+
+**Teste rápido** (numa célula):
+
+```python
+import numpy as np, matplotlib, sklearn, tensorflow as tf
+print(np.__version__, sklearn.__version__, tf.__version__)
+```
+
+Prefere o navegador? Com o ambiente ativado, `jupyter lab` também funciona.
 
 ## 📝 Sobre os exercícios avaliados
 
