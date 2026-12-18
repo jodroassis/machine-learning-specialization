@@ -17,9 +17,10 @@ Resumo com minhas palavras. Ver também [`anotacoes.md`](anotacoes.md).
 
 | Notebook | Tipo | Status |
 |---|---|---|
+| [Praticando Python e NumPy](exercicios/praticando-python-numpy.ipynb) ([soluções](exercicios/solucoes-praticando-python-numpy.ipynb)) | Exercício extra | ⬜ |
 | _(adicione aqui)_ | Lab opcional / Lab avaliado | ⬜ |
 
-Os notebooks ficam em [`labs/`](labs/).
+Os notebooks do curso ficam em [`labs/`](labs/); exercícios extras ficam em [`exercicios/`](exercicios/).
 
 ## Dúvidas e pontos para revisar
 
